@@ -1,0 +1,75 @@
+
+        /* Kuondoa nafasi za pembeni zilizozidi */
+        body {
+            font-family: "Times New Roman", serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 50px 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* Container kuu yenye upana kama wa picha yako */
+        .main-wrapper {
+            width: 800px;
+            background: white;
+            border: 1px solid #777;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Header yenye rangi ya kijivu kama picha */
+        .header {
+            background-color: #ddd;
+            padding: 15px;
+            text-align: center;
+            border-bottom: 1px solid #777;
+            font-size: 18px;
+            letter-spacing: 1px;
+        }
+
+        /* Sehemu ya katikati inayozigawa Menu na Dashboard */
+        .body-section {
+            display: flex;
+            min-height: 400px;
+        }
+
+        /* Sidebar - Menu */
+        .sidebar {
+            width: 25%;
+            border-right: 1px solid #777;
+            padding: 20px;
+        }
+
+        .sidebar h3 {
+            font-size: 16px;
+            margin-top: 0;
+            font-weight: normal;
+        }
+
+        .sidebar a {
+            display: block;
+            color: #0000EE;
+            text-decoration: underline;
+            margin-bottom: 12px;
+            font-size: 15px;
+        }
+
+        /* Sehemu ya Content (ADMIN DASHBOARD) */
+        .main-content {
+            width: 75%;
+            padding: 20px;
+            font-size: 18px;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #ddd;
+            padding: 8px;
+            text-align: center;
+            border-top: 1px solid #777;
+            font-size: 11px;
+            color: #333;
+        }
+    

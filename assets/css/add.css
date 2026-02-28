@@ -1,0 +1,150 @@
+
+        /* CSS yako uliyotoa ikiwa na marekebisho madogo ya vipimo */
+        body {
+            font-family: "Times New Roman", serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 50px 0; /* Nafasi ya juu na chini */
+            display: flex;
+            justify-content: center;
+        }
+
+        /* Container kuu - nimeiweka 700px ili ilingane na picha za PDF */
+        .main-container {
+            width: 800px; 
+            background: white;
+            border: 1px solid #000;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Sehemu ya Juu (Header) */
+        .header {
+            background-color: #e0e0e0;
+            padding: 15px;
+            text-align: center;
+            border-bottom: 1px solid #000;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        /* Sehemu ya Kati (Sidebar + Content) */
+        .middle-section {
+            display: flex;
+            min-height: 400px;
+        }
+
+        /* Menu ya pembeni - 25% ili kutoa nafasi zaidi kulia */
+        .sidebar {
+            width: 25%;
+            border-right: 1px solid #000;
+            padding: 20px;
+        }
+
+        .sidebar strong {
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        .sidebar a {
+            display: block;
+            color: blue;
+            text-decoration: underline;
+            margin-bottom: 10px;
+            font-size: 15px;
+        }
+
+        /* Sehemu ya Form - 75% */
+        .content {
+            width: 75%;
+            padding: 20px;
+        }
+
+        .content > strong {
+            display: block;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .form-container {
+            border: 1px solid #ccc;
+            padding: 15px;
+            background: #fff;
+        }
+
+        .form-title {
+            border-bottom: 1px solid #ccc;
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+            font-size: 14px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .form-group label {
+            width: 100px;
+            font-size: 14px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            flex: 1;
+            padding: 5px;
+            border: 1px solid #ccc;
+            font-family: serif;
+            resize: vertical;
+        }
+
+        .btn-submit {
+            display: block;
+            margin: 10px auto 0;
+            padding: 5px 25px;
+            background: #eee;
+            border: 1px solid #aaa;
+            cursor: pointer;
+            font-family: serif;
+        }
+
+        .required {
+            color: red;
+        }
+
+        /* Sehemu ya Chini (Footer) */
+        .footer {
+            background-color: #e0e0e0;
+            padding: 10px;
+            text-align: center;
+            border-top: 1px solid #000;
+            font-size: 11px;
+        }
+    .user-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+        .user-table th {
+            background-color: #f2f2f2;
+            text-align: left;
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+            font-weight: normal;
+        }
+        .user-table td {
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        .delete-link {
+            color: #a94442; 
+            text-decoration: none;
+        }
+        .view-title {
+            font-size: 18px;
+            margin-bottom: 20px;
+            display: block;
+            text-transform: uppercase;
+        }
